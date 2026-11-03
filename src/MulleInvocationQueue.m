@@ -286,8 +286,6 @@ static void   MulleInvocationQueueFinalizing( MulleInvocationQueue *self)
 
 - (void) _setState:(NSUInteger) state     MULLE_OBJC_THREADSAFE_METHOD
 {
-   assert( (NSUInteger) _mulle_atomic_pointer_read( &_atomic_state) != state);
-
    _mulle_atomic_pointer_write( &_atomic_state, (void *) state);
    if( (_configuration & MulleInvocationQueueMessageDelegateOnExecutionThread) &&
        [self isExecutionThread])
