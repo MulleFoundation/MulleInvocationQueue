@@ -189,6 +189,9 @@ static inline BOOL   MulleInvocationQueueStateCanBeCancelled( NSUInteger state)
 - (void) addInvocation:(NSInvocation *) invocation          MULLE_OBJC_THREADSAFE_METHOD;
 - (void) addFinalInvocation:(NSInvocation *) invocation     MULLE_OBJC_THREADSAFE_METHOD;
 
+// how many invocations are waiting, not counting the one that runs
+- (NSUInteger) numberOfInvocations                          MULLE_OBJC_THREADSAFE_METHOD;
+
 
 //
 // method **not** to be used by the executionThread and code that is "inside"
