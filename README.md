@@ -71,7 +71,7 @@ thread.
 
 ## Add
 
-Use [mulle-sde](//github.com/mulle-sde) to add MulleInvocationQueue to your project:
+Use [mulle-sde](https://mulle-sde.github.io/) to add MulleInvocationQueue to your project:
 
 ``` sh
 mulle-sde add github:MulleFoundation/MulleInvocationQueue
@@ -79,7 +79,7 @@ mulle-sde add github:MulleFoundation/MulleInvocationQueue
 
 ## Install
 
-Use [mulle-sde](//github.com/mulle-sde) to build and install MulleInvocationQueue and all dependencies:
+Use [mulle-sde](https://mulle-sde.github.io/) to build and install MulleInvocationQueue and all dependencies:
 
 ``` sh
 mulle-sde install --prefix /usr/local \
