@@ -47,6 +47,7 @@ struct/ObjC class: MulleInvocationQueue (subclass of NSObject)
 - Queue operations:
    - - (void) addInvocation:(NSInvocation *) invocation;
    - - (void) addFinalInvocation:(NSInvocation *) invocation;
+   - - (NSUInteger) numberOfInvocations; // waiting invocations, excluding the one that runs
    - - (BOOL) poll; // not for execution thread
    - - (int) invokeNextInvocation:(id) sender; // synchronous for testing
 
